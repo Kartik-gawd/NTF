@@ -1,50 +1,23 @@
-# DNS Security Analyzer
+# Selective Network Security Analyzer
 
-A lightweight **DNS traffic analysis and threat detection tool** developed as a university project.
+## Project Purpose
+This project is a lightweight, SIEM-like network security monitoring tool that analyzes selected protocols, extracts security-relevant events, applies a rule/behavior-based detection engine, and is designed for later ML component integration without rebuilding the core.
 
-The project analyzes DNS traffic from PCAP/PCAPNG files, extracts relevant features, and applies rule-based detection techniques to identify potentially suspicious DNS activity.
+## Minor vs Major Scope
+- **Minor Scope (Current)**: Offline DNS analyzer with a detection-ready and ML-ready architecture. It reads from PCAP files, processes DNS traffic, extracts features, applies rules, and generates findings.
+- **Major Scope (Future)**: Extends the same architecture to a live multi-protocol analyzer supporting DNS, ARP, DHCP, mDNS, and ICMP.
 
-## Features
+## Five Planned Protocols
+1. DNS (Current)
+2. ARP
+3. DHCP
+4. mDNS
+5. ICMP
 
-- PCAP/PCAPNG-based DNS traffic analysis
-- DNS query parsing and normalization
-- Feature extraction for DNS security analysis
-- Rule-based threat detection
-- Stateful analysis for behavioral patterns
-- Detection of:
-  - DGA-like domains
-  - DNS tunneling
-  - NXDOMAIN abuse
-  - Unusual DNS queries
-  - Suspicious DNS patterns
-- Detection findings stored in SQLite
-- Web-based dashboard for reviewing analysis results
+## Architecture Core Pipeline
+Packet/PCAP -> Capture/Reader -> Protocol Parser -> Normalized Event -> Feature Extraction -> Detection Engine -> Alert -> Event Storage -> Dashboard/Report
 
-## Architecture
-
-```text
-PCAP/PCAPNG
-     ↓
-PCAP Reader
-     ↓
-DNS Parser
-     ↓
-Normalized Events
-     ↓
-Feature Extraction
-     ↓
-Detection Engine
-     ↓
-Security Findings
-     ↓
-SQLite Database
-     ↓
-Dashboard
-```
-
-## Technology
-
-- **Python 3**
-- **Scapy**
-- **SQLite**
-- **HTML / CSS / JavaScript**
+## Extensibility
+- **Adding Future Protocols**: A new <protocol> package can be added to src/snsa/protocols/ and src/snsa/detection/rules/ without modifying the core NormalizedEvent schema or the detection engine.
+- **Adding Live Capture**: A LiveCapture implementation of CaptureSource will be provided. The rest of the pipeline simply accepts the parsed output via NormalizedEvents.
+- **Optional ML**: ML logic sits behind the MLModel interface. The deterministic detection engine can consume its MLSignal without relying on it as a core dependency.
