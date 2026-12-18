@@ -1,0 +1,28 @@
+{
+  "window_seconds": 120,
+  "burst_window_seconds": 10,
+  "min_samples": 15,
+  "weights": {
+    "request_rate": 0.35,
+    "burst_concentration": 0.30,
+    "broadcast_destination": 0.20,
+    "destination_fanout": 0.15
+  },
+  "thresholds": {
+    "broadcast_destination": 0.5,
+    "burst_concentration": 0.6,
+    "destination_fanout": 0.5
+  },
+  "score_threshold": 0.65,
+  "request_rate_cap": 80,
+  "destination_fanout_cap": 20,
+  "trusted_source_ips": [],
+  "allowlist_dampening": 0.3,
+  "calibration_metadata": {
+    "status": "uncalibrated_prior",
+    "note": "Weights and score_threshold are the plan's initial priors for ICMPFloodRule; W/W_burst from the ICMP dossier. min_samples and caps are Tier-3 engineering defaults pending replay calibration (ping flood, hping3 holdout).",
+    "benign_findings": 0,
+    "malicious_findings": 0,
+    "target_fpr": 0.05
+  }
+}

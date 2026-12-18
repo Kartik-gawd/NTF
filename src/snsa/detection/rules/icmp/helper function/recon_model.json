@@ -1,0 +1,29 @@
+{
+  "window_seconds": 120,
+  "burst_window_seconds": 10,
+  "min_samples": 5,
+  "weights": {
+    "target_sweep_breadth": 0.35,
+    "unreachable_ratio": 0.25,
+    "ttl_sequence_pattern": 0.25,
+    "type_code_probing": 0.15
+  },
+  "thresholds": {
+    "target_sweep_breadth": 0.5,
+    "unreachable_ratio": 0.3,
+    "ttl_sequence_pattern": 0.4,
+    "type_code_probing": 0.3
+  },
+  "score_threshold": 0.58,
+  "target_breadth_cap": 30,
+  "ttl_distinct_cap": 8,
+  "trusted_source_ips": [],
+  "allowlist_dampening": 0.3,
+  "calibration_metadata": {
+    "status": "uncalibrated_prior",
+    "note": "Weights and score_threshold are the plan's initial priors for ICMPReconRule. ttl_sequence_pattern is implemented as distinct-TTL diversity (StateManager cannot store ordering). With these priors an echo-only sweep with no unreachable responses cannot reach the threshold; calibration (nmap -PE/-PP training captures) is expected to adjust weights/threshold.",
+    "benign_findings": 0,
+    "malicious_findings": 0,
+    "target_fpr": 0.05
+  }
+}

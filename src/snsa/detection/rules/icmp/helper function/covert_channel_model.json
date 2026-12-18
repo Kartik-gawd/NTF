@@ -1,0 +1,26 @@
+{
+  "window_seconds": 120,
+  "burst_window_seconds": 10,
+  "min_samples": 6,
+  "weights": {
+    "non_os_payload_divergence": 0.35,
+    "payload_variance": 0.30,
+    "seq_id_inconsistency": 0.20,
+    "base64_ascii_signature": 0.15
+  },
+  "thresholds": {
+    "non_os_payload_divergence": 0.5,
+    "payload_variance": 0.5,
+    "seq_id_inconsistency": 0.3,
+    "base64_ascii_signature": 0.8
+  },
+  "score_threshold": 0.53,
+  "payload_change_fraction": 0.25,
+  "calibration_metadata": {
+    "status": "uncalibrated_prior",
+    "note": "Weights and score_threshold are the plan's initial priors for ICMPCovertChannelRule. min_samples, payload_change_fraction and tagging thresholds are Tier-3 engineering defaults. OS ping reference patterns (Windows literal; Linux-style incrementing run) are unverified against real captures and must be validated during calibration.",
+    "benign_findings": 0,
+    "malicious_findings": 0,
+    "target_fpr": 0.05
+  }
+}

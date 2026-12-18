@@ -1,0 +1,54 @@
+{
+    "weights": {
+        "entropy": 0.20,
+        "ngram_anomaly": 0.35,
+        "gibberish": 0.15,
+        "digit_ratio": 0.10,
+        "length": 0.05,
+        "unique_ratio": 0.10,
+        "consecutive_consonants": 0.05
+    },
+    "thresholds": {
+        "entropy": 3.80,
+        "consonant_ratio": 0.80,
+        "digit_ratio": 0.22,
+        "sld_length": 16,
+        "ngram_anomaly": 0.60,
+        "gibberish": 0.60
+    },
+    "score_threshold": 0.38,
+    "unvalidated_calibration_notice": "Baseline lexical threshold for TLS SNI observations; not yet calibrated against a labeled TLS dataset.",
+    "tld_frequency_default": 0.05,
+    "allowlist_score_dampening": 0.25,
+    "tranco_score_dampening": 0.50,
+    "resolver_allowlist": [
+        "cloudflare-dns.com",
+        "mozilla.cloudflare-dns.com",
+        "dns.google",
+        "dns.quad9.net",
+        "dns.adguard.com",
+        "dns.nextdns.io",
+        "one.one.one.one",
+        "dns.opendns.com",
+        "doh.opendns.com",
+        "doh.cleanbrowsing.org",
+        "dns.controld.com",
+        "doh.mullvad.net"
+    ],
+    "infrastructure_allowlist": [
+        "googleapis.com",
+        "google.com",
+        "gstatic.com",
+        "cloudflare.com",
+        "microsoft.com",
+        "azure.com",
+        "amazonaws.com",
+        "apple.com",
+        "steampowered.com",
+        "akamai.net",
+        "akamaiedge.net",
+        "fastly.net",
+        "github.com",
+        "github.io"
+    ]
+}

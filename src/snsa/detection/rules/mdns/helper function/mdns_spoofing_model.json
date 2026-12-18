@@ -1,0 +1,38 @@
+{
+  "allowlist_dampening": 0.25,
+  "burst_window_seconds": 15,
+  "conflict_strengths": {
+    "established_recent": 1.0,
+    "established_silent": 0.7,
+    "fresh_recent": 0.6,
+    "fresh_silent": 0.4
+  },
+  "divergence_strengths": {
+    "addr_disjoint_idle": 0.7,
+    "addr_disjoint_live": 1.0,
+    "target_changed_idle": 0.35,
+    "target_changed_live": 0.5
+  },
+  "finding_cooldown_seconds": 10.0,
+  "flap_cap": 5,
+  "flip_bonus": 0.1,
+  "flip_bonus_max": 0.3,
+  "flush_claim_window_seconds": 10.0,
+  "identical_rdata_factor": 0.25,
+  "reannounce_baseline": 3,
+  "reannounce_cap": 30,
+  "score_threshold": 0.48,
+  "third_party_goodbye": {
+    "established": 1.0,
+    "fresh": 0.7
+  },
+  "trusted_instance_suffixes": [],
+  "trusted_source_ips": [],
+  "weights": {
+    "goodbye_cache_flush_abuse": 0.15,
+    "ip_divergence_for_known_svc": 0.25,
+    "rapid_reannouncement_rate": 0.25,
+    "service_instance_conflict": 0.35
+  },
+  "window_seconds": 120
+}

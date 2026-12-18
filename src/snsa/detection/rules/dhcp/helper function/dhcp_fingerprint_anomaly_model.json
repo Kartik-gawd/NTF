@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "calibration_status": "uncalibrated_prior",
+    "source": "protocol_detection_rules_plan.md",
+    "note": "Tier 2/3 values are initial engineering priors, not fitted on labeled DHCP data. vendor profile table in features.py is a small illustrative set, not an exhaustive fingerprint database."
+  },
+  "weights": {
+    "option_ordering_anomaly": 0.35,
+    "hostname_entropy": 0.25,
+    "vendor_class_mismatch": 0.25,
+    "param_request_divergence": 0.15
+  },
+  "score_threshold": 0.55,
+  "hostname_entropy_cap": 4.0,
+  "min_hostname_length": 4
+}

@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "calibration_status": "uncalibrated_prior",
+    "source": "protocol_detection_rules_plan.md",
+    "note": "Tier 2/3 values are initial engineering priors, not fitted on labeled DHCP data."
+  },
+  "weights": {
+    "discover_volume": 0.35,
+    "mac_churn_rate": 0.35,
+    "burst_concentration": 0.20,
+    "missing_request_ratio": 0.10
+  },
+  "score_threshold": 0.62,
+  "window_seconds": 60,
+  "min_samples": 10,
+  "discover_rate_cap": 50,
+  "mac_churn_cap": 30,
+  "burst_window_seconds": 15
+}

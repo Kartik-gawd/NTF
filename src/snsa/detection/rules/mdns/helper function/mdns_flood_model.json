@@ -1,0 +1,19 @@
+{
+  "allowlist_dampening": 0.25,
+  "amplification_cap_ratio": 10.0,
+  "announce_burst_cap": 60,
+  "burst_window_seconds": 15,
+  "finding_cooldown_seconds": 10.0,
+  "min_samples": 20,
+  "names_cap": 100,
+  "score_threshold": 0.63,
+  "trusted_source_ips": [],
+  "volume_cap": 400,
+  "weights": {
+    "announcement_burst_rate": 0.3,
+    "packet_rate_volume": 0.35,
+    "response_amplification_ratio": 0.2,
+    "unique_names_announced": 0.15
+  },
+  "window_seconds": 120
+}

@@ -1,0 +1,35 @@
+{
+    "weights": {
+        "encoded_label": 0.2,
+        "multiple_high_entropy_labels": 0.15,
+        "high_subdomain_entropy": 0.15,
+        "long_subdomain": 0.1,
+        "long_domain": 0.1,
+        "long_label": 0.1,
+        "txt_query": 0.1,
+        "invalid_chars": 0.1
+    },
+    "thresholds": {
+        "subdomain_entropy": 3.5,
+        "subdomain_length": 40,
+        "domain_length": 50,
+        "max_label_length": 30
+    },
+    "score_threshold": 0.5,
+    "allowlisted_suffixes": [
+        "amazonaws.com",
+        "googleusercontent.com",
+        "azureedge.net",
+        "windows.net",
+        "fastly.net",
+        "cloudflare.com",
+        "cloudfront.net",
+        "s3.amazonaws.com"
+    ],
+    "allowlist_score_dampening": 0.3,
+    "calibration_metadata": {
+        "benign_findings": 42383,
+        "malicious_findings": 1014661,
+        "target_fpr": 0.05
+    }
+}

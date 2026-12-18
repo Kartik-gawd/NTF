@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "calibration_status": "uncalibrated_prior",
+    "source": "protocol_detection_rules_plan.md",
+    "note": "Tier 2/3 values are initial engineering priors, not fitted on labeled ARP data. Recalibrate before production use."
+  },
+  "weights": {
+    "request_volume": 0.35,
+    "burst_concentration": 0.30,
+    "target_diversity": 0.20,
+    "broadcast_ratio": 0.15
+  },
+  "score_threshold": 0.58,
+  "window_seconds": 60,
+  "burst_window_seconds": 10,
+  "volume_cap": 200,
+  "target_diversity_cap": 30,
+  "min_samples": 5
+}

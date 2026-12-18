@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "calibration_status": "uncalibrated_prior",
+    "source": "protocol_detection_rules_plan.md",
+    "note": "Tier 2/3 values are initial engineering priors, not fitted on labeled DHCP data."
+  },
+  "weights": {
+    "wpad_option_present": 0.35,
+    "gateway_override": 0.30,
+    "dns_override": 0.25,
+    "abnormal_lease_ttl": 0.10
+  },
+  "score_threshold": 0.40,
+  "trusted_wpad_patterns": [],
+  "min_lease_seconds": 60,
+  "max_lease_seconds": 2592000
+}

@@ -1,0 +1,25 @@
+{
+    "window_seconds": 60,
+    "burst_window_seconds": 10,
+    "min_samples": 20,
+    "weights": {
+        "query_volume": 0.2,
+        "burst_concentration": 0.2,
+        "domain_distinctness": 0.3455,
+        "error_rcode_ratio": 0.2545
+    },
+    "thresholds": {
+        "domain_distinctness": 0.7,
+        "burst_concentration": 0.6,
+        "error_rcode_ratio": 0.5
+    },
+    "score_threshold": 0.5,
+    "query_volume_cap": 200,
+    "allowlist_dampening": 0.3,
+    "trusted_source_ips": [],
+    "calibration_metadata": {
+        "benign_findings": 1494311,
+        "malicious_findings": 2187668,
+        "target_fpr": 0.05
+    }
+}

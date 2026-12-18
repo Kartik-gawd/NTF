@@ -1,0 +1,53 @@
+{
+    "weights": {
+        "any_amplification": 0.198,
+        "ip_literal": 0.1485,
+        "numeric_label_ratio": 0.0297,
+        "label_entropy": 0.0495,
+        "deep_subdomain": 0.198,
+        "long_label_or_qname": 0.0495,
+        "low_ttl": 0.1981,
+        "tunneling_qtype": 0.0495,
+        "ip_diversity": 0.0297,
+        "invalid_chars": 0.0495
+    },
+    "thresholds": {
+        "label_count": 5,
+        "low_ttl": 10,
+        "long_label": 45,
+        "long_qname": 100,
+        "high_answer_count": 8
+    },
+    "score_threshold": 0.5,
+    "allowlisted_suffixes": [
+        "gstatic.com",
+        "google.com",
+        "amazonaws.com",
+        "googleusercontent.com",
+        "azureedge.net",
+        "windows.net",
+        "fastly.net",
+        "cloudflare.com",
+        "cloudflare-dns.com",
+        "one.one.one.one",
+        "steampowered.com",
+        "steamstatic.com",
+        "steamcommunity.com",
+        "cloudfront.net",
+        "akamaiedge.net",
+        "akamai.net",
+        "googleapis.com",
+        "github.io",
+        "githubusercontent.com"
+    ],
+    "allowlist_score_dampening": 0.3,
+    "tunneling_qtypes": [
+        "TXT",
+        "NULL"
+    ],
+    "calibration_metadata": {
+        "benign_findings": 1466145,
+        "malicious_findings": 2188844,
+        "target_fpr": 0.05
+    }
+}

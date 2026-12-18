@@ -1,0 +1,26 @@
+{
+  "window_seconds": 120,
+  "burst_window_seconds": 10,
+  "min_samples": 1,
+  "weights": {
+    "redirect_frequency": 0.40,
+    "non_router_origin": 0.30,
+    "target_diversity": 0.20,
+    "redirect_to_origin": 0.10
+  },
+  "thresholds": {
+    "redirect_frequency": 0.5,
+    "target_diversity": 0.5
+  },
+  "score_threshold": 0.42,
+  "redirect_frequency_cap": 4,
+  "target_diversity_cap": 4,
+  "trusted_gateway_ips": [],
+  "calibration_metadata": {
+    "status": "uncalibrated_prior",
+    "note": "Weights and score_threshold are the plan's initial priors for ICMPRedirectRule. trusted_gateway_ips is a Tier-1 administrative allowlist (never learned) and ships empty: until an operator lists real gateways, every redirect counts as non-router-origin. Caps and min_samples are Tier-3 defaults.",
+    "benign_findings": 0,
+    "malicious_findings": 0,
+    "target_fpr": 0.05
+  }
+}

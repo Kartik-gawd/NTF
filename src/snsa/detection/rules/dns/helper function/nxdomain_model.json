@@ -1,0 +1,37 @@
+{
+  "window_seconds": 120,
+  "burst_window_seconds": 15,
+  "min_samples": 3,
+  "weights": {
+    "burst_volume": 0.15,
+    "burst_concentration": 0.2,
+    "failure_ratio": 0.25,
+    "domain_distinctness": 0.15,
+    "tld_diversity": 0.1,
+    "lexical_anomaly": 0.15
+  },
+  "score_threshold": 0.51,
+  "burst_volume_cap": 30,
+  "allowlist_dampening": 0.3,
+  "benign_suffixes": [
+    "local",
+    "localhost",
+    "in-addr.arpa",
+    "ip6.arpa",
+    "home",
+    "internal",
+    "lan",
+    "localdomain",
+    "msftconnecttest.com",
+    "msftncsi.com",
+    "connectivity-check.ubuntu.com",
+    "captive.apple.com",
+    "connectivitycheck.gstatic.com"
+  ],
+  "trusted_source_ips": [],
+  "calibration_metadata": {
+    "benign_findings": 2619,
+    "malicious_findings": 330,
+    "target_fpr": 0.05
+  }
+}

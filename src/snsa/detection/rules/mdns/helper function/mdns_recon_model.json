@@ -1,0 +1,18 @@
+{
+  "allowlist_dampening": 0.25,
+  "breadth_cap": 15,
+  "burst_window_seconds": 15,
+  "finding_cooldown_seconds": 10.0,
+  "meta_cap": 10,
+  "min_samples": 5,
+  "ptr_names_cap": 30,
+  "score_threshold": 0.59,
+  "trusted_source_ips": [],
+  "weights": {
+    "burst_clustering": 0.15,
+    "meta_service_query_volume": 0.35,
+    "ptr_enumeration_rate": 0.2,
+    "service_type_sweep_breadth": 0.3
+  },
+  "window_seconds": 120
+}

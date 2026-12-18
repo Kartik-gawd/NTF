@@ -1,0 +1,28 @@
+{
+  "window_seconds": 120,
+  "burst_window_seconds": 15,
+  "min_samples": 10,
+  "weights": {
+    "subdomain_distinctness": 0.4,
+    "txt_null_ratio": 0.35,
+    "burst_concentration": 0.25
+  },
+  "thresholds": {
+    "subdomain_distinctness": 0.8,
+    "txt_null_ratio": 0.5,
+    "burst_concentration": 0.6
+  },
+  "score_threshold": 0.62,
+  "allowlisted_domains": [
+    "msftncsi.com",
+    "msftconnecttest.com",
+    "googleapis.com",
+    "googleusercontent.com"
+  ],
+  "allowlist_dampening": 0.2,
+  "calibration_metadata": {
+    "benign_findings": 734098,
+    "malicious_findings": 1173383,
+    "target_fpr": 0.05
+  }
+}

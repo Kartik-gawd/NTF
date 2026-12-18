@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "calibration_status": "uncalibrated_prior",
+    "source": "protocol_detection_rules_plan.md",
+    "note": "Tier 2/3 values are initial engineering priors, not fitted on labeled ARP data. Recalibrate before production use. oui_vendors is a small illustrative table, not an exhaustive OUI database."
+  },
+  "weights": {
+    "multi_ip_per_mac": 0.40,
+    "ip_oscillation": 0.30,
+    "new_mac_on_segment": 0.20,
+    "oui_vendor_mismatch": 0.10
+  },
+  "score_threshold": 0.54,
+  "window_seconds": 120,
+  "distinct_ip_cap": 5,
+  "oscillation_cap": 5,
+  "segment_baseline_seconds": 3600,
+  "min_samples": 2,
+  "oui_vendors": {
+    "00:1a:2b": "Cisco Systems",
+    "00:50:56": "VMware",
+    "08:00:27": "VirtualBox",
+    "00:0c:29": "VMware",
+    "b8:27:eb": "Raspberry Pi Foundation",
+    "dc:a6:32": "Raspberry Pi Trading",
+    "f4:5c:89": "Apple",
+    "a4:83:e7": "Apple"
+  }
+}

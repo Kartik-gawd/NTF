@@ -1,0 +1,18 @@
+{
+  "claimant_identity": "mac",
+  "established_age_seconds": 30.0,
+  "established_min_count": 5,
+  "flush_retention_seconds": 60.0,
+  "identity_ttl_seconds": 3600.0,
+  "incumbent_handover_seconds": 300.0,
+  "max_events_per_source": 4096,
+  "max_sources": 10000,
+  "max_subjects": 20000,
+  "max_ttl_horizon_seconds": 86400.0,
+  "prune_interval_seconds": 30.0,
+  "query_match_window_seconds": 10.0,
+  "retention_window_seconds": 300.0,
+  "sibling_dedupe_seconds": 0.25,
+  "solicit_window_seconds": 5.0,
+  "trusted_reflectors": []
+}

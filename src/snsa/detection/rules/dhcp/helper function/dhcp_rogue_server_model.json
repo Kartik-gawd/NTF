@@ -1,0 +1,18 @@
+{
+  "_meta": {
+    "calibration_status": "uncalibrated_prior",
+    "source": "protocol_detection_rules_plan.md",
+    "note": "Tier 2/3 values are initial engineering priors, not fitted on labeled DHCP data. No ML calibration planned for this rule; weights/thresholds are heuristic choices, to be corrected by the operator rather than a training pipeline."
+  },
+  "trusted_dhcp_servers": [],
+  "weights": {
+    "unknown_server_id": 0.40,
+    "server_count_anomaly": 0.25,
+    "gateway_dns_divergence": 0.20,
+    "offer_race_condition": 0.15
+  },
+  "score_threshold": 0.45,
+  "window_seconds": 180,
+  "server_count_cap": 2,
+  "min_samples": 1
+}

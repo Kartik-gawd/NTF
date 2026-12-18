@@ -1,0 +1,18 @@
+{
+  "_meta": {
+    "calibration_status": "uncalibrated_prior",
+    "source": "protocol_detection_rules_plan.md",
+    "note": "Tier 2/3 values are initial engineering priors, not fitted on labeled ARP data. Recalibrate before production use. redundancy_protocol_dampening added: VRRP (00:00:5e:00:01:xx, RFC5798) / HSRP (00:00:0c:07:ac:xx) are standardized virtual-MAC prefixes, not calibrated."
+  },
+  "weights": {
+    "gratuitous_burst": 0.35,
+    "ip_conflict": 0.3,
+    "new_mac_for_ip": 0.2,
+    "gateway_claim": 0.15
+  },
+  "score_threshold": 0.48,
+  "window_seconds": 120,
+  "gratuitous_burst_cap": 3,
+  "gateway_ips": [],
+  "redundancy_protocol_dampening": 0.4
+}

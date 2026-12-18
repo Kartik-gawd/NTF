@@ -1,0 +1,27 @@
+{
+  "window_seconds": 120,
+  "burst_window_seconds": 10,
+  "min_samples": 6,
+  "weights": {
+    "payload_size_anomaly": 0.3,
+    "payload_entropy": 0.3,
+    "echo_rate_volume": 0.2,
+    "bidirectional_payload": 0.2
+  },
+  "thresholds": {
+    "payload_entropy": 6.0,
+    "payload_size_delta": 16
+  },
+  "score_threshold": 0.49,
+  "payload_size_delta_cap": 200,
+  "payload_entropy_cap": 7.5,
+  "echo_rate_volume_cap": 40,
+  "calibration_metadata": {
+    "status": "uncalibrated_prior",
+    "note": "Weights and score_threshold are the plan's initial engineering priors (protocol_detection_rules_plan.md, Protocol 3: ICMP, ICMPTunnelingRule), not values fitted against labeled replay data. window_seconds/burst_window_seconds come from the ICMP pre-flight dossier's stateful horizon (W=120s, W_burst=10s). min_samples, the caps, and the two tagging thresholds are Tier-3 engineering defaults pending calibration against ptunnel/icmpsh/hans training captures and the hans holdout.",
+    "benign_findings": 0,
+    "malicious_findings": 0,
+    "target_fpr": 0.05
+  },
+  "stock_fill_similarity": 0.8
+}
