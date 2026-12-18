@@ -233,7 +233,7 @@ window.showFindingDetail = async function(f) {
                     eventsHtml += `<tr style="cursor:pointer;" onclick='openEventDetail(${JSON.stringify(e).replace(/'/g, "&#39;")})'>
                         <td>${ts(e.timestamp).split(' ')[1] || '—'}</td>
                         <td>${esc(e.dst_ip || '—')}</td>
-                        <td title="${esc(e.payload?.qname || '')}">${esc(e.payload?.qname || '—')}</td>
+                        <td title="${esc(e.payload?.qname || e.payload?.sni || '')}">${esc(e.payload?.qname || e.payload?.sni || '—')}</td>
                         <td>${esc(e.payload?.qtype || '—')}</td>
                         <td>${esc(e.payload?.rcode || '—')}</td>
                         <td>${esc(e.payload?.ttl || '—')}</td>
@@ -414,7 +414,7 @@ window.showIncidentDetail = async function(inc) {
                     eventsHtml += `<tr style="cursor:pointer;" onclick='openEventDetail(${JSON.stringify(e).replace(/'/g, "&#39;")})'>
                         <td>${ts(e.timestamp).split(' ')[1] || '—'}</td>
                         <td>${esc(e.dst_ip || '—')}</td>
-                        <td title="${esc(e.payload?.qname || '')}">${esc(e.payload?.qname || '—')}</td>
+                        <td title="${esc(e.payload?.qname || e.payload?.sni || '')}">${esc(e.payload?.qname || e.payload?.sni || '—')}</td>
                         <td>${esc(e.payload?.qtype || '—')}</td>
                         <td>${esc(e.payload?.rcode || '—')}</td>
                         <td>${esc(e.payload?.ttl || '—')}</td>
@@ -754,7 +754,7 @@ async function loadEvents() {
                 <td>${esc(e.src_ip || '—')}</td>
                 <td>${esc(e.dst_ip || '—')}</td>
                 <td>${esc(e.event_type)}</td>
-                <td title="${esc(e.payload?.qname || '—')}">${esc(e.payload?.qname || '—')}</td>
+                <td title="${esc(e.payload?.qname || e.payload?.sni || '—')}">${esc(e.payload?.qname || e.payload?.sni || '—')}</td>
                 <td>${esc(e.payload?.qtype || '—')}</td>
                 <td>${esc(e.payload?.rcode || '—')}</td>
                 <td>${badges || '<span style="color:var(--text-secondary)">—</span>'}</td>
